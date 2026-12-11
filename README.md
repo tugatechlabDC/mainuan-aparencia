@@ -1,6 +1,6 @@
 <div align="center">
 
-![Mainuan Aparência](package/usr/share/mainuan-aparencia/logoMainuan.png)
+![Mainuan Aparência](usr/share/mainuan-aparencia/logoMainuan.png)
 
 # MAINUAN APARÊNCIA
 
