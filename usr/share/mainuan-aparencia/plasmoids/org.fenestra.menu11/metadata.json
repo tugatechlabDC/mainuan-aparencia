@@ -1,0 +1,35 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "naykkalak"
+            }
+        ],
+        "BugReportUrl": "https://github.com/naykkalak/fenestra-menu-11/issues",
+        "Category": "Application Launchers",
+        "Description": "Windows 11 style start menu with a KDE Connect mobile panel, part of the Fenestra series",
+        "Description[fr]": "Menu Démarrer façon Windows 11 avec un volet mobile KDE Connect, de la série Fenestra",
+        "Description[de]": "Startmenü im Stil von Windows 11 mit KDE-Connect-Mobilbereich, aus der Fenestra-Serie",
+        "Description[es]": "Menú de inicio estilo Windows 11 con panel móvil de KDE Connect, de la serie Fenestra",
+        "Description[it]": "Menu Start in stile Windows 11 con pannello mobile KDE Connect, della serie Fenestra",
+        "Description[nl]": "Startmenu in Windows 11-stijl met een KDE Connect-paneel voor je telefoon, uit de Fenestra-serie",
+        "Description[pl]": "Menu Start w stylu Windows 11 z panelem telefonu KDE Connect, z serii Fenestra",
+        "Description[pt]": "Menu Iniciar estilo Windows 11 com painel móvel KDE Connect, da série Fenestra",
+        "Description[ru]": "Меню «Пуск» в стиле Windows 11 с мобильной панелью KDE Connect, из серии Fenestra",
+        "Description[tr]": "KDE Connect mobil paneli ile Windows 11 tarzı başlat menüsü, Fenestra serisinden",
+        "Description[ja]": "KDE Connect のモバイルパネル付き Windows 11 風スタートメニュー（Fenestra シリーズ）",
+        "Description[zh_CN]": "带 KDE Connect 移动面板的 Windows 11 风格开始菜单（Fenestra 系列）",
+        "EnabledByDefault": true,
+        "Icon": "fenestra-menu-11",
+        "Id": "org.fenestra.menu11",
+        "License": "GPL-3.0+",
+        "Name": "Fenestra Menu 11",
+        "Version": "2.1.1",
+        "Website": "https://github.com/naykkalak/fenestra-menu-11"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

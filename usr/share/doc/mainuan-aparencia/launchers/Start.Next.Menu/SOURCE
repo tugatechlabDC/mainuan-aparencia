@@ -1,0 +1,7 @@
+Start Next Menu (Start.Next.Menu)
+Author: zayronxio
+Upstream: https://github.com/zayronxio/Start.Next
+Revision: 527e9781dc36fad3ca5a6ad469233a682a76eb27 2025-11-16
+Licence: GPL-2.0-or-later
+The project ships no licence file; its metadata names the licence above, whose full text is in /usr/share/common-licenses.
+Packaged unmodified (only metadata.json added where the project has metadata.desktop alone).

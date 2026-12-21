@@ -1,0 +1,11 @@
+{
+    "KPlugin": {
+        "Authors": [ { "Name": "Mainuan" } ],
+        "Id": "Mainuan_C",
+        "Name": "Mainuan Light",
+        "Name[pt]": "Mainuan Claro",
+        "Name[pt_BR]": "Mainuan Claro",
+        "Name[es]": "Mainuan Claro",
+        "Name[fr]": "Mainuan Clair"
+    }
+}

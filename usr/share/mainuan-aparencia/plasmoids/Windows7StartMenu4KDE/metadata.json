@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "Windows7StartMenu4KDE",
+        "Version": "1.3.0",
+        "Name": "Windows7StartMenu4KDE",
+        "Description": "Windows 7 style application launcher",
+        "Category": "Application Launchers",
+        "Icon": "start-here-kde",
+        "License": "AGPL-3.0-or-later",
+        "EnabledByDefault": true,
+        "Authors": [
+            {
+                "Name": "walterdemacedorodrigues",
+                "Email": "wmr2@cin.ufpe.br"
+            }
+        ],
+        "Website": "https://github.com/walterdemacedorodrigues/Windows7StartMenu4KDE",
+        "BugReportUrl": "https://github.com/walterdemacedorodrigues/Windows7StartMenu4KDE/issues"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

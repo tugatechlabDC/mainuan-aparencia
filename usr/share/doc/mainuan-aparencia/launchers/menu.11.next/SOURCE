@@ -1,0 +1,7 @@
+Menu 11 Next (menu.11.next)
+Author: Eisteed
+Upstream: https://github.com/eisteed/menu-11-next
+Revision: eda5490e4e0b66c2bf7fe1c9594ab9ba605545c7 2026-05-22
+Licence: GPL-2.0-or-later
+The project ships no licence file; its metadata names the licence above, whose full text is in /usr/share/common-licenses.
+Packaged unmodified (only metadata.json added where the project has metadata.desktop alone).

@@ -1,0 +1,20 @@
+#!/bin/sh
+# Installs, in the background, the extra packages the program uses (store and previews). Plasma Login Manager is not installed here: it replaces SDDM.
+# It waits for the package manager to finish first, so it works however the package was installed
+# (apt, the software store or dpkg). A package that is not in the repositories is skipped.
+set -e
+case "$1" in
+    configure)
+        if command -v apt-get >/dev/null 2>&1; then
+            setsid sh -c '
+                for pkg in knewstuff-dialog qml6-module-org-kde-newstuff python3-pyside6.qtwidgets python3-pyside6.qtsvg qt6-style-kvantum qml6-module-qt5compat-graphicaleffects qml6-module-qtquick-effects qml6-module-org-kde-ksvg; do
+                    if ! dpkg -s "$pkg" 2>/dev/null | grep -q "^Status: install ok installed"; then
+                        DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=600 install -y --no-install-recommends "$pkg" \
+                            >> /var/log/mainuan-aparencia-extras.log 2>&1 || true
+                    fi
+                done
+            ' </dev/null >/dev/null 2>&1 &
+        fi
+        ;;
+esac
+exit 0

@@ -1,0 +1,12 @@
+[KNewStuff3]
+Name=Application Launchers
+Name[pt]=Lançadores de aplicações
+Name[pt_BR]=Lançadores de aplicativos
+Name[es]=Lanzadores de aplicaciones
+Name[fr]=Lanceurs d'applications
+ProvidersUrl=https://autoconfig.kde.org/ocs/providers.xml
+Categories=Plasma 6 Menus
+StandardResource=tmp
+Uncompress=never
+InstallationCommand=kpackagetool6 --type Plasma/Applet --install %f
+UninstallCommand=kpackagetool6 --type Plasma/Applet --remove %f

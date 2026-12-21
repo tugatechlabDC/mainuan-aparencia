@@ -1,0 +1,7 @@
+Plasma Drawer (p-connor.plasma-drawer)
+Author: Connor Popp
+Upstream: https://github.com/p-connor/plasma-drawer
+Revision: a1eec560875e9715ea3cf6e861b7a052abfd70f2 2026-01-19
+Licence: GPL-3.0-or-later
+The project ships no licence file; its metadata names the licence above, whose full text is in /usr/share/common-licenses.
+Packaged unmodified (only metadata.json added where the project has metadata.desktop alone).

@@ -1,0 +1,29 @@
+Package: mainuan-aparencia
+Version: 2.4.2
+Architecture: all
+Maintainer: Mainuan <mainuan@localhost>
+Section: kde
+Priority: optional
+Installed-Size: 124948
+Depends: python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, dbus-bin | dbus, qt6-svg-plugins, qml6-module-org-kde-kirigami, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, qml6-module-qtqml-workerscript
+Recommends: knewstuff-dialog, qml6-module-org-kde-newstuff, python3-pyside6.qtwidgets, python3-pyside6.qtsvg, plasma-workspace, sddm, kde-config-sddm, libkf6kcmutils-bin, systemd, pkexec | policykit-1, pipewire-bin | pulseaudio-utils, qt6-style-kvantum, qml6-module-qt5compat-graphicaleffects, qml6-module-qtquick-effects, qml6-module-org-kde-ksvg
+Description: Mainuan appearance settings
+ Customize KDE Plasma in one place. The Appearance page works as in Mainuan
+ Welcome: visual style, light or dark system theme and the accent colour
+ (KDE colour scheme, Kora icons, wallpaper and the Mainuan avatar), and the
+ desktop layouts of the Welcome plus the "Painel W11" and "Painel Mac" layouts,
+ which also apply the Win11OS and MacTahoe Liquid global themes (included)
+ without changing the user's wallpaper. Every other layout restores the Mainuan
+ appearance set in Mainuan Welcome: global theme, colours, accent wallpaper,
+ application and Plasma style, decoration, sounds, icons, cursor, window
+ behaviour and desktop effects.
+ .
+ Also includes appearance menus: global themes, colours, application and
+ Plasma styles, window decorations, sounds, icons, cursors, window behaviour,
+ desktop effects, application launcher, start-up screens and the
+ authentication screen (SDDM), with
+ previews as in System Settings. The application launcher page swaps the
+ panel's launcher in place and ships Fenestra Menu 11, DeepinMenu Classic,
+ Tahoe Launcher, Plasma Drawer, Menu 11 Next, Windows 7 Start Menu for KDE
+ and Start Next Menu; Orbit Menu is offered from the KDE store. The window follows the system light/dark mode
+ and the language follows the system.
