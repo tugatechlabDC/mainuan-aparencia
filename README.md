@@ -75,6 +75,7 @@ Gera `build/mainuan-aparencia_<versão>.deb` (precisa de `dpkg-deb`).
 
 ## Estrutura do repositório
 
+```
 package/                      árvore do pacote (DEBIAN/ + usr/)
   DEBIAN/control, postinst, postrm
   usr/bin/mainuan-aparencia
@@ -91,7 +92,7 @@ tools/stage_themes.py         atualiza os temas incluídos a partir dos projetos
 tools/stage_launchers.py      atualiza os lançadores incluídos a partir dos repositórios de origem
 tools/draw_launcher_previews.py  desenha as ilustrações dos lançadores sem captura de ecrã
 build.sh                      cria o .deb
-
+```
 ## 🙏 Créditos
 
 - Baseado no **Mainuan Welcome 1.0** (ruscher), cujas páginas QML e layouts deram origem a esta versão independente.
